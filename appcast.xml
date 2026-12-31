@@ -5,6 +5,15 @@
     <description>Kown 自动更新源</description>
     <language>zh</language>
     <item>
+      <title>0.40.0</title>
+      <pubDate>Thu, 31 Dec 2026 12:53:23 +0000</pubDate>
+      <sparkle:version>614</sparkle:version>
+      <sparkle:shortVersionString>0.40.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/macuhy/kown-mac/releases/tag/v0.40.0</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/macuhy/kown-mac/releases/download/v0.40.0/Kown.zip" length="34471938" type="application/octet-stream" sparkle:edSignature="X7iHn8AkAA5dEErRHFZZ5V0w0CWc/JYYovgVzIp1pfRwFg7561s5MbhczgWQC/xHf4hKsFA+3plfgRF27lypBQ==" sparkle:os="macos" />
+    </item>
+    <item>
       <title>0.39.1</title>
       <pubDate>Sun, 27 Dec 2026 00:13:37 +0000</pubDate>
       <sparkle:version>597</sparkle:version>
